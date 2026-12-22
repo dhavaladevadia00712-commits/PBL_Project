@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Raw uncleaned source download (keep cleaned data/pc_games_dataset.csv)
+data/raw_steam_games.csv
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
